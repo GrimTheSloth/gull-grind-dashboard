@@ -27,5 +27,5 @@ As a check, models trained on 2022 to 2024 data were used to predict 2025 sales 
 Closed days are excluded from averages and forecast as zero. Missing sales and customer data are excluded rather than treated as zero. Missing temperatures are estimated using values from neighbouring days.
 
 ## AI-use statement
-I used Claude (Claude Sonnet 5.6, via claude.ai) to analyse the data, select and backtest the forecasting method, write and test the code, and draft this README.
+I used Claude (Claude Sonnet 5.6, via claude.ai) to analyse the data, select and backtest the forecasting method. In addition to that, it was used to aid in writing and testing the code, as well as drafting this README.
 
