@@ -19,7 +19,7 @@ Each store has its own regression model based on the logarithm of daily sales. T
 
 The 2026 forecast uses typical weather for each date. Assumed volume growth is 0% for Downtown, 1% for Port Dalhousie, 3% for Niagara-on-the-Lake, 4% for Brock, and 2% for Niagara Falls. A 3% price increase is applied once from April 1.
 
-R-squared values for log sales are 0.81 for Downtown, 0.93 for Port Dalhousie, 0.93 for Niagara-on-the-Lake, 0.95 for Brock, and 0.96 for Niagara Falls
+R-squared values for log sales are 0.81 for Downtown, 0.93 for Port Dalhousie, 0.93 for Niagara-on-the-Lake, 0.95 for Brock, and 0.96 for Niagara Falls.
 
 As a check, models trained on 2022 to 2024 data were used to predict 2025 sales for the four older stores. Their average weekly error was about 7% without added growth and about 5 to 6% with 3 to 5% growth. This test used actual 2025 weather and settings selected after comparing results, so the 2026 forecast may be less accurate.
 
