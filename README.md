@@ -29,3 +29,11 @@ Closed days are excluded from averages and forecast as zero. Missing sales and c
 ## AI-use statement
 I used Claude (Claude Sonnet 5.6, via claude.ai) to analyse the data, select and backtest the forecasting method. In addition to that, it was used to aid in writing and testing the code, as well as drafting this README.
 
+# NOTE
+When trying to run it, in the terminal run:
+
+pip install -r requirements.txt
+streamlit run app.py
+
+Then open port 8501 from the ports tab.
+If you get "streamlit: command not found", use "python -m streamlit run app.py"
